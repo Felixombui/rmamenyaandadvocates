@@ -58,6 +58,7 @@
         <div class="btn-row">
           <a class="btn btn--primary" href="{{ route('person', 'rodney-moindi-amenya') }}">Full profile @include('partials.icons', ['name' => 'arrow', 'class' => 'arrow'])</a>
           <a class="btn btn--ghost" data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}">@include('partials.icons', ['name' => 'phone'])<span>Call <span data-cfg="phone">{{ $firm['phone_display'] }}</span></span></a>
+          <a class="btn btn--ghost" data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}">@include('partials.icons', ['name' => 'phone'])<span>Call <span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span></span></a>
         </div>
       </div>
     </div>

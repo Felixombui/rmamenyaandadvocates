@@ -51,8 +51,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ asset('css/style.css') }}?v=4">
-<script src="{{ asset('js/site-config.js') }}?v=3"></script>
+<link rel="stylesheet" href="{{ asset('css/style.css') }}?v=5">
+<script src="{{ asset('js/site-config.js') }}?v=4"></script>
 @include('seo.schemas')
 </head>
 <body>
@@ -63,6 +63,6 @@
 </main>
 @include('partials.footer')
 @include('partials.whatsapp')
-<script src="{{ asset('js/main.js') }}?v=3"></script>
+<script src="{{ asset('js/main.js') }}?v=4"></script>
 </body>
 </html>

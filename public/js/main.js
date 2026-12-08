@@ -35,12 +35,14 @@
     document.querySelectorAll('[data-cfg="' + key + '"]').forEach(function (el) { if (value) el.textContent = value; });
   }
   setText("phone", cfg.phoneDisplay);
+  setText("phone-office", cfg.phoneOfficeDisplay);
   setText("address", cfg.address);
   setText("hours", cfg.hours);
   setText("admitted", cfg.admitted);
   setText("email", cfg.email);
 
   document.querySelectorAll('[data-cfg-href="tel"]').forEach(function (a) { if (cfg.phoneIntl) a.href = "tel:" + cfg.phoneIntl; });
+  document.querySelectorAll('[data-cfg-href="tel-office"]').forEach(function (a) { if (cfg.phoneOfficeIntl) a.href = "tel:" + cfg.phoneOfficeIntl; });
   document.querySelectorAll('[data-cfg-href="wa"]').forEach(function (a) {
     if (cfg.whatsappNumber) a.href = "https://wa.me/" + cfg.whatsappNumber + "?text=" + encodeURIComponent("Hello, R.M. Amenya & Company Advocates. I would like to speak with an advocate regarding a legal matter. Kindly let me know how you can assist me");
   });
@@ -173,9 +175,9 @@
           .then(function (res) {
             var sent = res.ok && res.j && (res.j.success === true || res.j.success === "true");   // the text "false" must NOT count as success
             if (sent) { say("success", "Thank you. Your message has been sent and we will respond during office hours."); form.reset(); }
-            else { say("error", (res.j && res.j.message) || "Your message could not be sent. Please call or WhatsApp " + (cfg.phoneDisplay || "us") + " instead."); }
+            else { say("error", (res.j && res.j.message) || "Your message could not be sent. Please call or WhatsApp " + (cfg.phoneDisplay || "us") + " or call " + (cfg.phoneOfficeDisplay || "the office") + " instead."); }
           })
-          .catch(function () { say("error", "Your message could not be sent. Please call or WhatsApp " + (cfg.phoneDisplay || "us") + " instead."); })
+          .catch(function () { say("error", "Your message could not be sent. Please call or WhatsApp " + (cfg.phoneDisplay || "us") + " or call " + (cfg.phoneOfficeDisplay || "the office") + " instead."); })
           .finally(function () { btn.disabled = false; btn.querySelector("span").textContent = "Send enquiry"; });
         return;
       }

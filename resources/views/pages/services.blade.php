@@ -14,7 +14,7 @@
   <section class="section">
     <div class="container prose center">
       <h2>Speak to us about your matter.</h2>
-      <p class="lede">The firm advises clients from Westlands, Nairobi. Call or WhatsApp <span data-cfg="phone">{{ $firm['phone_display'] }}</span> during office hours to discuss how we can help.</p>
+      <p class="lede">The firm advises clients from Westlands, Nairobi. Call or WhatsApp <span data-cfg="phone">{{ $firm['phone_display'] }}</span> or call the office on <span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span> during office hours to discuss how we can help.</p>
       <div class="btn-row"><a class="btn btn--primary" href="{{ route('contact') }}#book">Book a Consultation @include('partials.icons', ['name' => 'arrow', 'class' => 'arrow'])</a></div>
     </div>
   </section>
@@ -72,7 +72,7 @@
               <summary>{{ $faq['q'] }}</summary>
               <div class="answer">
                 @if($loop->first)
-                  <p>Call or WhatsApp <a data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><span data-cfg="phone">{{ $firm['phone_display'] }}</span></a>, or use the form on the <a href="{{ route('contact') }}#book">Contact page</a>. We confirm a time during office hours (Mon – Fri, 8am – 5pm).</p>
+                  <p>Call or WhatsApp <a data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><span data-cfg="phone">{{ $firm['phone_display'] }}</span></a>, call the office on <a data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}"><span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span></a>, or use the form on the <a href="{{ route('contact') }}#book">Contact page</a>. We confirm a time during office hours (Mon – Fri, 8am – 5pm).</p>
                 @else
                   <p>{{ $faq['a'] }}</p>
                 @endif

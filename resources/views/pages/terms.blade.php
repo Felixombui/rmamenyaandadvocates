@@ -25,7 +25,7 @@
       <h2>Intellectual property</h2>
       <p>The firm's name, logo and the content of this website belong to the firm. Please do not copy or reuse them without permission.</p>
       <h2>Contact</h2>
-      <p>Questions about these terms can be sent to us on <span data-cfg="phone">{{ $firm['phone_display'] }}</span>.</p>
+      <p>Questions about these terms can be sent to us on <span data-cfg="phone">{{ $firm['phone_display'] }}</span> or the office line <span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span>.</p>
     </div>
   </section>
 @endsection

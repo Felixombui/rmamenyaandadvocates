@@ -21,7 +21,8 @@
           <div><strong>Rodney Amenya</strong><span>Founding &amp; Managing Partner · Advocate of the High Court of Kenya</span></div>
         </div>
         <div class="info-list" style="margin-top:var(--s-5)">
-          <a class="info-item" data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><div class="icon">@include('partials.icons', ['name' => 'phone'])</div><div><small>Call</small><strong data-cfg="phone">{{ $firm['phone_display'] }}</strong><span>Tap to call</span></div></a>
+          <a class="info-item" data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><div class="icon">@include('partials.icons', ['name' => 'phone'])</div><div><small>Call / WhatsApp</small><strong data-cfg="phone">{{ $firm['phone_display'] }}</strong><span>Tap to call</span></div></a>
+          <a class="info-item" data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}"><div class="icon">@include('partials.icons', ['name' => 'phone'])</div><div><small>Office</small><strong data-cfg="phone-office">{{ $firm['phone_office_display'] }}</strong><span>Tap to call {{ $firm['phone_office_raw'] }}</span></div></a>
           <a class="info-item" data-cfg-href="wa" href="https://wa.me/{{ $firm['whatsapp'] }}" target="_blank" rel="noopener"><div class="icon">@include('partials.icons', ['name' => 'wa'])</div><div><small>WhatsApp</small><strong data-cfg="phone">{{ $firm['phone_display'] }}</strong><span>Message us directly</span></div></a>
           <a class="info-item" data-needs-email hidden data-cfg-href="mail" href="#"><div class="icon">@include('partials.icons', ['name' => 'mail'])</div><div><small>Email</small><strong data-cfg="email"></strong></div></a>
           <div class="info-item"><div class="icon">@include('partials.icons', ['name' => 'pin'])</div><div><small>Office</small><strong data-cfg="address">{{ $firm['address'] }}</strong></div></div>

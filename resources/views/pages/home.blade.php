@@ -23,6 +23,7 @@
       <div>@include('partials.icons', ['name' => 'pin'])<p><small>Our office</small><strong data-cfg="address">{{ $firm['address'] }}</strong></p></div>
       <div>@include('partials.icons', ['name' => 'clock'])<p><small>Office hours</small><strong data-cfg="hours">{{ $firm['hours'] }}</strong></p></div>
       <div>@include('partials.icons', ['name' => 'chat'])<p><small>Call or WhatsApp</small><strong data-cfg="phone">{{ $firm['phone_display'] }}</strong></p></div>
+      <div>@include('partials.icons', ['name' => 'phone'])<p><small>Office</small><strong data-cfg="phone-office">{{ $firm['phone_office_display'] }}</strong></p></div>
     </div>
   </div>
 
@@ -116,7 +117,7 @@
               <summary>{{ $faq['q'] }}</summary>
               <div class="answer">
                 @if($loop->first)
-                  <p>Call or WhatsApp <a data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><span data-cfg="phone">{{ $firm['phone_display'] }}</span></a>, or use the form on the <a href="{{ route('contact') }}#book">Contact page</a>. We confirm a time during office hours (Mon – Fri, 8am – 5pm).</p>
+                  <p>Call or WhatsApp <a data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><span data-cfg="phone">{{ $firm['phone_display'] }}</span></a>, call the office on <a data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}"><span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span></a>, or use the form on the <a href="{{ route('contact') }}#book">Contact page</a>. We confirm a time during office hours (Mon – Fri, 8am – 5pm).</p>
                 @else
                   <p>{{ $faq['a'] }}</p>
                 @endif
@@ -137,6 +138,7 @@
           <div class="info-item"><div class="icon">@include('partials.icons', ['name' => 'pin'])</div><div><small>Office</small><strong data-cfg="address">{{ $firm['address'] }}</strong></div></div>
           <div class="info-item"><div class="icon">@include('partials.icons', ['name' => 'clock'])</div><div><small>Office hours</small><strong data-cfg="hours">{{ $firm['hours'] }}</strong></div></div>
           <a class="info-item" data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><div class="icon">@include('partials.icons', ['name' => 'phone'])</div><div><small>Call or WhatsApp</small><strong data-cfg="phone">{{ $firm['phone_display'] }}</strong></div></a>
+          <a class="info-item" data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}"><div class="icon">@include('partials.icons', ['name' => 'phone'])</div><div><small>Office</small><strong data-cfg="phone-office">{{ $firm['phone_office_display'] }}</strong></div></a>
         </div>
       </div>
       <div class="map-frame" data-reveal>

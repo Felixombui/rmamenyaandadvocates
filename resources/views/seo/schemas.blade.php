@@ -14,7 +14,11 @@
         'url' => $origin.'/',
         'logo' => ['@type' => 'ImageObject', 'url' => $logo],
         'image' => $logo,
-        'telephone' => $firm['phone_intl'],
+        'telephone' => [$firm['phone_intl'], $firm['phone_office_intl']],
+        'contactPoint' => [
+            ['@type' => 'ContactPoint', 'telephone' => $firm['phone_intl'], 'contactType' => 'customer service', 'areaServed' => 'KE', 'availableLanguage' => ['en', 'sw']],
+            ['@type' => 'ContactPoint', 'telephone' => $firm['phone_office_intl'], 'contactType' => 'customer service', 'areaServed' => 'KE', 'availableLanguage' => ['en', 'sw']],
+        ],
         'foundingDate' => '2025',
         'slogan' => $firm['tagline'],
         'address' => [
@@ -46,7 +50,7 @@
         'description' => 'Founder-led Nairobi law firm: civil litigation, arbitration, employment and labour, commercial litigation, debt recovery and tax disputes.',
         'url' => $origin.'/',
         'image' => $logo,
-        'telephone' => $firm['phone_intl'],
+        'telephone' => [$firm['phone_intl'], $firm['phone_office_intl']],
         'priceRange' => '$$',
         'currenciesAccepted' => 'KES',
         'paymentAccepted' => 'Cash, Bank Transfer, M-Pesa',

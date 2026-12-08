@@ -13,6 +13,8 @@ window.RMA_CONFIG = {
   phoneDisplay: "0717 409 202",          // how the number is shown on the page
   phoneIntl: "+254717409202",            // for tap-to-call links (no spaces)
   whatsappNumber: "254717409202",        // WhatsApp number, country code first, no + or spaces
+  phoneOfficeDisplay: "0184 315 957",    // office / landline
+  phoneOfficeIntl: "+254184315957",
   email: "",                             // e.g. "info@rmamenya.co.ke"  (leave blank until you have one)
   address: "Unit F2, Divyam Office Suites, Cedar Road, off Lantana Road, Westlands, Nairobi, Kenya",
   hours: "Mon – Fri, 8am – 5pm",

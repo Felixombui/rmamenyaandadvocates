@@ -242,7 +242,7 @@ return [
     'faqs' => [
         [
             'q' => 'How do I book a consultation?',
-            'a' => 'Call or WhatsApp 0717 409 202 (+254717409202), or use the form on the Contact page. We confirm a time during office hours (Mon – Fri, 8am – 5pm).',
+            'a' => 'Call or WhatsApp 0717 409 202 (+254717409202), call 0184 315 957 (0184315957), or use the form on the Contact page. We confirm a time during office hours (Mon – Fri, 8am – 5pm).',
         ],
         [
             'q' => 'What should I bring to a first consultation?',

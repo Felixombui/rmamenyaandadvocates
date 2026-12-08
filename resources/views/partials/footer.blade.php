@@ -30,6 +30,7 @@
         <ul class="footer-contact">
           <li>@include('partials.icons', ['name' => 'pin'])<span data-cfg="address">{{ $firm['address'] }}</span></li>
           <li>@include('partials.icons', ['name' => 'phone'])<a data-cfg-href="tel" href="tel:{{ $firm['phone_intl'] }}"><span data-cfg="phone">{{ $firm['phone_display'] }}</span></a></li>
+          <li>@include('partials.icons', ['name' => 'phone'])<a data-cfg-href="tel-office" href="tel:{{ $firm['phone_office_intl'] }}"><span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span></a></li>
           <li data-needs-email hidden>@include('partials.icons', ['name' => 'mail'])<a data-cfg-href="mail" href="#"><span data-cfg="email"></span></a></li>
           <li>@include('partials.icons', ['name' => 'clock'])<span data-cfg="hours">{{ $firm['hours'] }}</span></li>
         </ul>

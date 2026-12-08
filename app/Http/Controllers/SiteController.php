@@ -90,7 +90,7 @@ class SiteController extends Controller
 
         return $this->page('pages.service', [
             'title' => $service['title'].' | R.M. Amenya & Co. Advocates, Nairobi',
-            'description' => $service['short'].' R.M. Amenya & Company Advocates, Westlands, Nairobi. Call 0717 409 202.',
+            'description' => $service['short'].' R.M. Amenya & Company Advocates, Westlands, Nairobi. Call 0717 409 202 or 0184 315 957.',
             'keywords' => $service['keywords'].', '.config('firm.keywords_base'),
             'canonical' => route('service', $service['slug']),
             'nav' => 'services',
@@ -107,8 +107,8 @@ class SiteController extends Controller
     {
         return $this->page('pages.contact', [
             'title' => 'Contact Us | R.M. Amenya & Co. Advocates, Westlands, Nairobi',
-            'description' => 'Contact R.M. Amenya & Company Advocates in Westlands, Nairobi. Call or WhatsApp 0717 409 202, Monday to Friday, 8am to 5pm, or send an enquiry.',
-            'keywords' => 'contact R.M. Amenya Advocates, book consultation Nairobi, WhatsApp advocate Westlands, 0717 409 202, Divyam Office Suites',
+            'description' => 'Contact R.M. Amenya & Company Advocates in Westlands, Nairobi. Call or WhatsApp 0717 409 202, call 0184 315 957, Monday to Friday, 8am to 5pm, or send an enquiry.',
+            'keywords' => 'contact R.M. Amenya Advocates, book consultation Nairobi, WhatsApp advocate Westlands, 0717 409 202, 0184315957, Divyam Office Suites',
             'canonical' => route('contact'),
             'nav' => 'contact',
             'topic' => $request->query('topic'),

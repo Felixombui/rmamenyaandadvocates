@@ -13,7 +13,7 @@
     <div class="container prose">
       <div class="draft-banner"><strong>Draft for the firm's review.</strong> This notice is a starting point written for the Data Protection Act, 2019 (Kenya). The advocate should read it, correct it and confirm whether the firm must register with the Office of the Data Protection Commissioner before it goes live.</div>
       <h2>Who we are</h2>
-      <p>{{ $firm['legal_name'] }}, based in {{ $firm['address'] }} ("the firm", "we"), is the data controller for personal data collected through this website. Contact: <span data-cfg="phone">{{ $firm['phone_display'] }}</span>. Website: rmamenyaandcoadvocates.com.</p>
+      <p>{{ $firm['legal_name'] }}, based in {{ $firm['address'] }} ("the firm", "we"), is the data controller for personal data collected through this website. Contact: <span data-cfg="phone">{{ $firm['phone_display'] }}</span> or office <span data-cfg="phone-office">{{ $firm['phone_office_display'] }}</span>. Website: rmamenyaandcoadvocates.com.</p>
       <h2>What we collect</h2>
       <ul>
         <li>Details you give in the enquiry form: name, phone number, email address (optional), the topic of your matter and your message.</li>
